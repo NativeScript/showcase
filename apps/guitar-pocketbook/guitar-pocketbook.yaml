@@ -1,0 +1,6 @@
+name: Guitar Pocketbook
+description: A guitar you can learn from. Tap a chord and hear it strummed on real, synthesized strings while every finger lights up on the fretboard.
+links:
+  android: https://play.google.com/store/apps/details?id=io.nstudio.guitarpocketbook
+  ios: https://apps.apple.com/us/app/guitar-pocketbook/id6814297918
+flavor: angular

@@ -1,0 +1,6 @@
+name: OpenJS Foundation
+description: Stay connected to the OpenJS Foundation, the vendor-neutral home of Node.js, Electron, jQuery, webpack, and other open source projects the web runs on.
+links:
+  android: https://play.google.com/store/apps/details?id=org.openjsf.app
+  ios: https://apps.apple.com/us/app/openjs-foundation/id6792399541
+flavor: angular
